@@ -1,3 +1,4 @@
+# Currently initializes Ollama
 
 import logging
 import os

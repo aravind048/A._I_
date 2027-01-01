@@ -1,3 +1,5 @@
+# FAISS vector storage
+
 import shutil
 from pathlib import Path
 
